@@ -36,6 +36,10 @@ You can use a class and give it an alias using the `as` keyword. An example of t
 
 and then to reference the class later in your code, you would reference it as its alias.
 
+To import multiple classes from one package, you can use the following syntax:
+
+`use java.io.{IOException, InputStream, OutputStream}`
+
 ### Macro Statements
 
 Macros are similar to `#define` statements in C and C++. The difference is that they only apply to function calls. This means that you can call a macro, and it will resolve to the macro's resolution. To define a macro, use the following call:
