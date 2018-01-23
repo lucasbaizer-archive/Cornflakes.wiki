@@ -53,7 +53,7 @@ Objects of type `string`, `java.util.List`, and `java.util.Map` have indexer fun
 Functions can return iterators using a special syntax. To declare an iterator function, use the `iter` keyword in a function declaration. For example,
 
 ```
-public iter function getIterator() {
+public iter func getIterator() {
    // ...
 }
 ```
@@ -61,7 +61,7 @@ public iter function getIterator() {
 To add an item to an iterator, use the `yield` keyword, following by a value. For example,
 
 ```
-public iter function getIterator() {
+public iter func getIterator() {
     var x = "Hello, "
     yield x
     yield "World"
