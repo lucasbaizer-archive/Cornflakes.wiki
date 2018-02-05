@@ -12,7 +12,7 @@
 * [If Statements](https://github.com/LucasBaizer/Cornflakes/wiki/If-Statements)
 * [While Loops](https://github.com/LucasBaizer/Cornflakes/wiki/While-Loops)
 * [For Loops](https://github.com/LucasBaizer/Cornflakes/wiki/For-Loops)
-* [Foreach Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
+* [For-each Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
 ### Functions
 * [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
 * [Indexer Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions)
