@@ -21,24 +21,3 @@ The return type is the type that the function will return. This can be not set f
 To call a function, use the syntax `[name]([parameters])`.
 
 For example, `Integer.parseInt(1)`.
-
-## Getters and Setters
-Getters and setters can be called normally, but they also can be reference like variables.
-
-For example, you can call the `getVariable()` method in two ways:
-
-```
-var x = obj.getVariable()
-var x = obj.variable
-```
-
-The first is the traditional way to get the variable. The second is syntactical sugar for the first.
-
-To call a setter `setVariable(i32)`, you can use two ways as well:
-
-```
-obj.setVariable(1)
-obj.variable = 1
-```
-
-The second is syntactical sugar for the first.
