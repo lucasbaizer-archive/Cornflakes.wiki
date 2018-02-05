@@ -14,7 +14,7 @@
 * [While Loops](https://github.com/LucasBaizer/Cornflakes/wiki/While-Loops)
 * [For Loops](https://github.com/LucasBaizer/Cornflakes/wiki/For-Loops)
 * [For-each Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
-### Expections
+### Exceptions
 * [Throwing Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Throwing-Exceptions)
 * [Handling Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Handling-Exceptions)
 ### Functions
