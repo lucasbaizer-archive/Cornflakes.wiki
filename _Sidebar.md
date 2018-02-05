@@ -10,6 +10,7 @@
 * [Tuples](https://github.com/LucasBaizer/Cornflakes/wiki/Tuples)
 * [Pseudopointers](https://github.com/LucasBaizer/Cornflakes/wiki/Pseudopointers)
 ### Logic
+* [Boolean Expressions](https://github.com/LucasBaizer/Cornflakes/wiki/Boolean-Expressions)
 * [If Statements](https://github.com/LucasBaizer/Cornflakes/wiki/If-Statements)
 * [While Loops](https://github.com/LucasBaizer/Cornflakes/wiki/While-Loops)
 * [For Loops](https://github.com/LucasBaizer/Cornflakes/wiki/For-Loops)
