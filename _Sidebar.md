@@ -1,6 +1,6 @@
-[Home](Home)
-
 ### Basics
+* [Homepage](Home)
+* [Hello World](https://github.com/LucasBaizer/Cornflakes/wiki/Hello-World)
 * [Class Declaration](https://github.com/LucasBaizer/Cornflakes/wiki/Class-Declaration)
 ### Types
 * [Primitive Types](https://github.com/LucasBaizer/Cornflakes/wiki/Primitive-Types)
@@ -22,5 +22,6 @@
 * [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
 * [Indexer Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions)
 * [Iterator Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Iterator-Functions)
-* [Variable-Syntax Function References](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Syntax-Function-References# )
+* [Variable-Syntax Function References](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Syntax-Function-References#)
+* [Operator Overloading](https://github.com/LucasBaizer/Cornflakes/wiki/Operator-Overloading)
 * [Macros](https://github.com/LucasBaizer/Cornflakes/wiki/Macros)
