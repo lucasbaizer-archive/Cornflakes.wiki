@@ -15,9 +15,6 @@
 * [While Loops](https://github.com/LucasBaizer/Cornflakes/wiki/While-Loops)
 * [For Loops](https://github.com/LucasBaizer/Cornflakes/wiki/For-Loops)
 * [For-each Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
-### Exceptions
-* [Throwing Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Throwing-Exceptions)
-* [Handling Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Handling-Exceptions)
 ### Functions
 * [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
 * [Indexer Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions)
@@ -25,3 +22,6 @@
 * [Variable-Syntax Function References](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Syntax-Function-References#)
 * [Operator Overloading](https://github.com/LucasBaizer/Cornflakes/wiki/Operator-Overloading)
 * [Macros](https://github.com/LucasBaizer/Cornflakes/wiki/Macros)
+### Exceptions
+* [Throwing Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Throwing-Exceptions)
+* [Handling Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Handling-Exceptions)
