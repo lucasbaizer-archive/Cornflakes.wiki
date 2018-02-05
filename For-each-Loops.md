@@ -37,3 +37,4 @@ for var i = 0; i < 10; i++ {
     println!(i)
 }
 ```
+Ranges can also be given `f32` values for the range. In the future, all primitive types will be supported.
