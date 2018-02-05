@@ -42,4 +42,4 @@ To import multiple classes from one package, you can use the following syntax:
 
 ### Macro Statements
 
-Macro statements can be found in the **Macros** section of the documentation.
+Macro statements can be found in the [Macros](Macros) section of the documentation.
