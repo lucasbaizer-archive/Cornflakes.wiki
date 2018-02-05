@@ -5,6 +5,7 @@
 ### Types
 * [Primitive Types](https://github.com/LucasBaizer/Cornflakes/wiki/Primitive-Types)
 * [Variable Declaration](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Declaration)
+* [Modifiers](https://github.com/LucasBaizer/Cornflakes/wiki/Modifiers)
 * [Arrays](https://github.com/LucasBaizer/Cornflakes/wiki/Arrays)
 * [Tuples](https://github.com/LucasBaizer/Cornflakes/wiki/Tuples)
 * [Pseudopointers](https://github.com/LucasBaizer/Cornflakes/wiki/Pseudopointers)
