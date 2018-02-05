@@ -1,5 +1,18 @@
 [Home](Home)
 
-Types
-
-*
+### Basics
+* [Class Declaration](https://github.com/LucasBaizer/Cornflakes/wiki/Class-Declaration)
+### Types
+* [Primitive Types](https://github.com/LucasBaizer/Cornflakes/wiki/Primitive-Types)
+* [Variable Declaration](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Declaration)
+* [Arrays](https://github.com/LucasBaizer/Cornflakes/wiki/Arrays)
+* [Pseudopointers](https://github.com/LucasBaizer/Cornflakes/wiki/Pseudopointers)
+### Control Flow
+* [If Statements](https://github.com/LucasBaizer/Cornflakes/wiki/If-Statements)
+* [While Loops](https://github.com/LucasBaizer/Cornflakes/wiki/While-Loops)
+* [For Loops](https://github.com/LucasBaizer/Cornflakes/wiki/For-Loops)
+* [Foreach Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
+### Functions
+* [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
+* [Variable-Syntax Function References](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Syntax-Function-References# )
+* [Macros](https://github.com/LucasBaizer/Cornflakes/wiki/Macros)
