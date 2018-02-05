@@ -17,31 +17,7 @@ The parameters are comma-separated parameters to the function. See the **Variabl
 
 The return type is the type that the function will return. This can be not set for `void` returning methods, or `void` can be the explicit return type.
 
-
-
-### Iterator Functions
-
-Functions can return iterators using a special syntax. To declare an iterator function, use the `iter` keyword in a function declaration. For example,
-
-```
-public iter func getIterator() {
-   // ...
-}
-```
-
-To add an item to an iterator, use the `yield` keyword, following by a value. For example,
-
-```
-public iter func getIterator() {
-    var x = "Hello, "
-    yield x
-    yield "World"
-}
-```
-
-Iterator functions return a `java.util.Iterator` implementation that can be iterated over in a `foreach` loop.
-
-## Calling Functions
+### Calling Functions
 To call a function, use the syntax `[name]([parameters])`.
 
 For example, `Integer.parseInt(1)`.
