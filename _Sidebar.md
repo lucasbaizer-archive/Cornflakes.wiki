@@ -9,11 +9,14 @@
 * [Arrays](https://github.com/LucasBaizer/Cornflakes/wiki/Arrays)
 * [Tuples](https://github.com/LucasBaizer/Cornflakes/wiki/Tuples)
 * [Pseudopointers](https://github.com/LucasBaizer/Cornflakes/wiki/Pseudopointers)
-### Control Flow
+### Logic
 * [If Statements](https://github.com/LucasBaizer/Cornflakes/wiki/If-Statements)
 * [While Loops](https://github.com/LucasBaizer/Cornflakes/wiki/While-Loops)
 * [For Loops](https://github.com/LucasBaizer/Cornflakes/wiki/For-Loops)
 * [For-each Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
+### Expections
+* [Throwing Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Throwing-Exceptions)
+* [Handling Exceptions](https://github.com/LucasBaizer/Cornflakes/wiki/Handling-Exceptions)
 ### Functions
 * [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
 * [Indexer Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions)
