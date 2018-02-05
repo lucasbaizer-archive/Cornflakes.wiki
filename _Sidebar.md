@@ -6,6 +6,7 @@
 * [Primitive Types](https://github.com/LucasBaizer/Cornflakes/wiki/Primitive-Types)
 * [Variable Declaration](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Declaration)
 * [Arrays](https://github.com/LucasBaizer/Cornflakes/wiki/Arrays)
+* [Tuples](https://github.com/LucasBaizer/Cornflakes/wiki/Tuples)
 * [Pseudopointers](https://github.com/LucasBaizer/Cornflakes/wiki/Pseudopointers)
 ### Control Flow
 * [If Statements](https://github.com/LucasBaizer/Cornflakes/wiki/If-Statements)
@@ -14,5 +15,7 @@
 * [Foreach Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
 ### Functions
 * [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
+* [Indexer Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions)
+* [Iterator Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Iterator-Functions)
 * [Variable-Syntax Function References](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Syntax-Function-References# )
 * [Macros](https://github.com/LucasBaizer/Cornflakes/wiki/Macros)
