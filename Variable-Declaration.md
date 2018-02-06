@@ -46,3 +46,6 @@ public func myFunction(firstParameter: i32) {
     // ...
 }
 ```
+
+### Variable Mutability Paradigm
+It is a common paradigm in Cornflakes to only declare a variable as a `var` instead of a `const` if it is ever changed. It you have a variable which has a value that is never changed, then you should always use `const`.
