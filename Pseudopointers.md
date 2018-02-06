@@ -61,7 +61,7 @@ var y: i32 = *x
 println!(y)
 ```
 
-throws a `NullPointerException` when we attempt to dereference the pseudopointer (this will be fixed in the future).
+throws a `NullPointerException` when we attempt to dereference the pseudopointer. It is good practice to _always_ assign a default value to pseudopointers on initialization.
 
 ### What can this be used for?
 In Java, parameters are _always_ pass by value. When a heap-stored object is passed to a function (or, in Java terms, a method), the _reference_ to the object is passed _by value_. For more on this, check out [this StackOverflow question](https://stackoverflow.com/questions/40480/). So, in Java, if you set a value to a parameter within a function (method), it is only changed within that method. The original variable passed to it by the caller is unchanged. In Cornflakes, this is the same way, but using pseudopointers we can have an option to not do this. For example,
