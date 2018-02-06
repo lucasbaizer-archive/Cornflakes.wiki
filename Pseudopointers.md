@@ -1,5 +1,5 @@
 ### What are Pseudopointers?
-Pseudopointers are heap-stored objects which contain a reference to either a primitive type or an object reference. "Pseudopointers" literally means "fake pointers"-- they act just like hardware pointers, but do not actually point to a location in hardware memory.
+Pseudopointers are heap-stored objects which contain a reference to either a primitive type or an object reference. "Pseudopointer" literally means "fake pointer"-- its acts just like a hardware pointer, but does not actually point to a location in hardware memory.
 
 ### Declaring Pseudopointer Types
 To declare a pseudopointer type, the syntax is the type of the value being referenced, following by an asterisk (*). For example, to declare a pseudopointer which references an `i32` (primitive) type, the declaration would look like this:
