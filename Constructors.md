@@ -1,5 +1,11 @@
 ### Declaring Constructors
-Constructors are syntactically identical to [functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions), except they do not have the `func` keyword and they must have the name `constructor`. For example,
+Constructors are syntactically very similar to [functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions), except for a few key things:
+
+* Constructors do not have the `func` keyword.
+* Constructors cannot have a return type.
+* Constructors must have the name `constructor`.
+
+For example,
 
 ```
 public constructor(x: i32) {
