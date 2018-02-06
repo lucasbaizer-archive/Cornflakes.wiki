@@ -1,4 +1,4 @@
-Welcome to the Cornflakes wiki!
+Welcome to the Cornflakes wiki! Here, you can see Cornflakes syntax and examples of it being used.
 
 This wiki is a work in progress. The content on it may be incorrect or incomplete.
 
