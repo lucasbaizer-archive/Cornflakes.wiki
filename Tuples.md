@@ -56,4 +56,19 @@ var x: (i32, string, object) = (3, "Hello", null)
 println!(x[0])
 ```
 
-prints `3`.
+prints `3`. To set a value in a tuple, the logic is just the same. For example,
+
+```
+var x: (i32, i32) = (1, 2)
+x[0] = 5
+println!(x[0])
+```
+
+prints `5`. When setting a value in a tuple, the type of the value being assigned must be the type declared at that index by the tuple. Thus,
+
+```
+var x: (i32, i32) = (1, 2)
+x[0] = "hello"
+```
+
+does not compile because `string` is not an `i32`.
