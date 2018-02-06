@@ -17,6 +17,7 @@
 * [For-each Loops](https://github.com/LucasBaizer/Cornflakes/wiki/Foreach-Loops)
 ### Functions
 * [Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Functions)
+* [Constructors](https://github.com/LucasBaizer/Cornflakes/wiki/Constructors)
 * [Indexer Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions)
 * [Iterator Functions](https://github.com/LucasBaizer/Cornflakes/wiki/Iterator-Functions)
 * [Variable-Syntax Function References](https://github.com/LucasBaizer/Cornflakes/wiki/Variable-Syntax-Function-References#)
