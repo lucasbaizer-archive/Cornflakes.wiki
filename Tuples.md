@@ -52,4 +52,8 @@ println!(x[1])
 prints `2`. And,
 
 ```
-var x: (
+var x: (i32, string, object) = (3, "Hello", null)
+println!(x[0])
+```
+
+prints `3`.
