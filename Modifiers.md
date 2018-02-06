@@ -7,6 +7,7 @@ Access modifiers designate the accessibility of classes, variables, and function
 * `serial` designates a class to be serializable; this is the replacement for implementing the `java.io.Serializable` interface
 
 ## Constructor and Function-Specific Modifiers
+* `abstract` designates a function to be abstract; it has no body and must be implemented by subclasses which are not abstract
 * `final` designates a function as being unable to be overridden
 * `sync` designates a function to be synchronized; when it is called, a monitor is locked on the current class (for `static sync` functions) or on the instance (for instance `sync` functions)
 * `this` designates a function to be an indexer function (see [Indexer Functions](Indexer-Functions))
