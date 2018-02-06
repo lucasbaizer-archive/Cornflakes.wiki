@@ -1,5 +1,8 @@
 ## Access Modifiers
-Access modifiers designate the accessibility of classes, variables, and functions. [This documentation](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html) explains this concept well, and contains the names for the modifiers in Java as well as Cornflakes.
+Access modifiers designate the accessibility of classes, member variables, and functions. [This documentation](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html) explains this concept well, and contains the names for the modifiers in Java as well as Cornflakes.
+
+## Staticity
+The `static` modifier can be used with member variables and functions to designate that they can be referenced without an instance of their declaring class.
 
 ## Class-Specific Modifiers
 * `abstract` designates a class as being abstract; instances of the class cannot be created, and it can contain abstract functions
