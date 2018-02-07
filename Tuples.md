@@ -1,6 +1,6 @@
 ### What are Tuples?
 Tuples are similar to arrays, but there are a few key differences.
-* Each index of the tuple has a specific type, and the value at that index must be that type or a subclass of the type.
+* Each index of the tuple has a specific type, and the value at that index must be that of that type or a subclass of the type.
 * The length and types of a tuple are assigned at declaration and cannot be changed.
 * Tuple values are referenced using [index notation](https://github.com/LucasBaizer/Cornflakes/wiki/Indexer-Functions).
 * They are not Java-interoperable. They must be [converted to an array](https://lucasbaizer.github.io/Cornflakes/cornflakes/lang/Tuple.html#toArray--) to be passed to Java functions, due to their strict typing nature.
