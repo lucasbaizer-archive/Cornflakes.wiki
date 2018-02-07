@@ -1,7 +1,7 @@
-# What is operator overloading?
+### What is operator overloading?
 Operator overloading allows objects to have mathematical or boolean operations performed on them, with the logic for doing so being explicitly written in the form a [function](https://github.com/LucasBaizer/Cornflakes/wiki/Functions).
 
-# Declaring Operator Overloads
+### Declaring Operator Overloads
 Operator overloads look like the following:
 
 ```
