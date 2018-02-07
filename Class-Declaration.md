@@ -22,7 +22,7 @@ public class MyClass implements MySuperinterface
 public class MyClass extends MySuperclass implements MySuperinterface, MyOtherSuperinterface
 ```
 
-To declare a class as serializable, use the `serial` keyword.
+To declare a class as serializable, use the `serial` keyword. For more modifiers, see the [relevant wiki page](https://github.com/LucasBaizer/Cornflakes/wiki/Modifiers).
 
 ### Use Statements
 
