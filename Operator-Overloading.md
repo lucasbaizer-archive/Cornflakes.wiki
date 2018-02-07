@@ -38,3 +38,8 @@ println!(sum.val)
 ```
 
 and this would print `3`.
+
+### Predefined Operator Overloads
+The `add`, `subtract`, `multiply`, and `divide` methods are overloaded for `java.lang.BigInteger` and `java.lang.BigDecimal` (via the `+`, `-`, `*`, and `/` operators). In the future, all operators will be overloaded for these classes.
+
+The `equals` method is overloaded for `java.lang.String` objects using the `==` operator. So, you no longer have to do that awful Java notation where to compare strings you have to use the `equals` method.
