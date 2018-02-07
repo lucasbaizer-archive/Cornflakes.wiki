@@ -7,7 +7,7 @@ Functions follow the declaration seen below:
 }
 ```
 
-The modifiers are the usual Java modifiers such as `public`, `private`, `static`, etc.
+The [modifiers](https://github.com/LucasBaizer/Cornflakes/wiki/Modifiers) are the usual Cornflakes modifiers.
 
 The `func` keyword identifies the block as a function.
 
