@@ -5,7 +5,7 @@ Operator overloading allows objects to have mathematical or boolean operations p
 Operator overloads look like the following:
 
 ```
-[modifiers] operator [operator]([parameter of declaring type], [comparing variable]) -> [declaring type] {
+[modifiers] operator [operator]([parameter of declaring type], [comparing variable]): [declaring type] {
     // ...
 }
 ```
@@ -23,7 +23,7 @@ constructor(val: i32) {
     this.val = val
 }
 
-static operator func +(par1: CustomNumber, par2: CustomNumber) -> CustomNumber {
+operator +(par1: CustomNumber, par2: CustomNumber): CustomNumber {
     return CustomNumber(par1.val + par2.val)
 }
 ```
