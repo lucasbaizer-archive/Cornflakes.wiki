@@ -1,11 +1,11 @@
 ### What is operator overloading?
-Operator overloading allows objects to have mathematical or boolean operations performed on them, with the logic for doing so being explicitly written in the form a [function](https://github.com/LucasBaizer/Cornflakes/wiki/Functions).
+Operator overloading allows objects to have mathematical or boolean operations performed on them, with the logic for doing so being explicitly written in the form a [function](https://github.com/LucasBaizer/Cornflakes/wiki/Functions). Instead of using the `func` keyword, operator overloads use the `operator` keyword, and the `static` keyword is implied.
 
 ### Declaring Operator Overloads
 Operator overloads look like the following:
 
 ```
-[modifiers] static operator func [operator]([parameter of declaring type], [comparing variable]) -> [declaring type] {
+[modifiers] operator [operator]([parameter of declaring type], [comparing variable]) -> [declaring type] {
     // ...
 }
 ```
