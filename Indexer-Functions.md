@@ -3,13 +3,13 @@
 Classes can have functions which allow the class to be indexed like an array. To declare the getter for an indexer, use the following syntax:
 
 ```
-[modifiers] this func [<key>] -> [return type (value)] {
+[modifiers] indexer [<key>] -> [return type (value)] {
 }
 ```
 
 For the setter, use the following syntax:
 ```
-[modifiers] this func [<key>, <value>] {
+[modifiers] indexer [<key>, <value>] {
 }
 ```
 
