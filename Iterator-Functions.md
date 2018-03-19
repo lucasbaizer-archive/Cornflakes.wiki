@@ -1,6 +1,6 @@
 ### Iterator Functions
 
-Functions can return iterators using a special syntax. To declare an iterator function, use the `iter` keyword in a function declaration. For example,
+Functions can return iterators using a special syntax. To declare an iterator function, use the `iter` keyword in a function declaration instead of the `func` keyword. For example,
 
 ```
 public iter getIterator() {
