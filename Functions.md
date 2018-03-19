@@ -2,7 +2,7 @@
 Functions follow the declaration seen below:
 
 ```
-[modifiers] func [name]([parameters]) -> [return type] {
+[modifiers] func [name]([parameters]): [return type] {
     // ...
 }
 ```
